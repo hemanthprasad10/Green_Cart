@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="3" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-25T18:20:56 IST" name="Default suite" finished-at="2026-06-25T18:21:03 IST" duration-ms="7364">
+    <groups>
+    </groups>
+    <test started-at="2026-06-25T18:20:56 IST" name="Default test" finished-at="2026-06-25T18:21:03 IST" duration-ms="7364">
+      <class name="hemanth.Test.ProductQuantityTest">
+        <test-method is-config="true" signature="Initializedriver()[pri:0, instance:hemanth.Test.ProductQuantityTest@3754a4bf]" started-at="2026-06-25T18:20:56 IST" name="Initializedriver" finished-at="2026-06-25T18:20:58 IST" duration-ms="2247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Initializedriver -->
+        <test-method is-config="true" signature="loginToSite()[pri:0, instance:hemanth.Test.ProductQuantityTest@3754a4bf]" started-at="2026-06-25T18:20:58 IST" name="loginToSite" finished-at="2026-06-25T18:21:02 IST" duration-ms="4157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToSite -->
+        <test-method signature="QuantityShouldNotGoBelow1()[pri:0, instance:hemanth.Test.ProductQuantityTest@3754a4bf]" started-at="2026-06-25T18:21:02 IST" name="QuantityShouldNotGoBelow1" finished-at="2026-06-25T18:21:03 IST" duration-ms="915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- QuantityShouldNotGoBelow1 -->
+      </class> <!-- hemanth.Test.ProductQuantityTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
